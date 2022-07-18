@@ -1,5 +1,9 @@
 # ラグオリ
 
+## 属性
+
+- [【ラグオリ】属性の相性と倍率【ラグナロクオリジン】 | 昇遊GAME](https://syoyougame.jp/ragnarokorigin/6133006206)
+
 ## 精錬
 
 - [精錬コスト](https://gamewith.jp/ragnarokorigin/article/show/284191)
