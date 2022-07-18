@@ -13,3 +13,7 @@
 ## アイテム
 
 - [POT](https://github.com/SnowCait/ragori/wiki/POT)
+
+## MVP
+
+- [【ラグオリ】MVPパーティの判定方式について韓国公式をもとに改めて整理しました。　＠きぃ│arumilog](https://yuukixi2.com/ragori-mvp-party-hantei-info.html)
