@@ -1,5 +1,7 @@
 # ラグオリ
 
+- [めがねんゲームス](https://meganen.sakura.ne.jp/)
+
 ## 属性
 
 - [【ラグオリ】属性の相性と倍率【ラグナロクオリジン】 | 昇遊GAME](https://syoyougame.jp/ragnarokorigin/6133006206)
